@@ -1,7 +1,4 @@
-- 👋 Hi, I’m @aamit-singh
-- 👀 I’m interested in Cloud Services and Full Stack development
-- 🌱 I’m currently learning AWS
-- 📫 How to reach me - email me @aamit.singh.x@gmail.com
+Hi, I'm Amit, a senior software engineer with about 7 years of experience. I build real-time, event-driven systems with TypeScript, Node.js and AWS. You can reach me at aamit.singh.x@gmail.com.
 
 <!---
 aamit-singh/aamit-singh is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
